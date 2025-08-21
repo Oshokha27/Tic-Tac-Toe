@@ -1,0 +1,38 @@
+h1 {
+  text-align: center;
+}
+table {
+  margin: auto;
+}
+td {
+  width: 100px;
+  height: 100px;
+}
+.Cell1 {
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
+}
+.Cell2 {
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
+}
+.Cell3 {
+  border-bottom: 1px solid black;
+}
+.Cell4 {
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
+}
+.Cell5 {
+  border-right: 1px solid black;
+  border-bottom: 1px solid black;
+}
+.Cell6 {
+  border-bottom: 1px solid black;
+
+.Cell7 {
+  border-right: 1px solid black;
+}
+.Cell8 {
+  border-right: 1px solid black;
+}
